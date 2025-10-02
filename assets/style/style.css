@@ -96,6 +96,7 @@ img {
   margin-bottom: 15px;
   color: #23272a;
   font-size: 2rem;
+  line-height: 2.2rem;
 }
 
 .first-text p,
@@ -202,5 +203,10 @@ footer {
 
   .fourth-text p {
     width: 300px;
+  }
+
+  #third-section {
+    align-items: start;
+    gap: 30px;
   }
 }
