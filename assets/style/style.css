@@ -1,0 +1,202 @@
+@import url("https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans";
+}
+
+body {
+  min-height: 100vh;
+}
+
+p {
+  font-family: "Open sans";
+}
+
+header {
+  background-image: url("../imgs/background-discord.png");
+  background-color: #5727f6;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+}
+
+header h1 {
+  font-family: "Luckiest Guy";
+  color: white;
+  text-align: center;
+  width: 313px;
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 30px;
+  color: white;
+  width: 750px;
+  text-align: center;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+header button {
+  padding: 12px 25px;
+  border-radius: 50px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+#baixar-win {
+  color: #23272a;
+}
+
+#link-nav {
+  background-color: #23272a;
+  color: white;
+}
+
+#first-section,
+#second-section,
+#third-section,
+#fourth-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+#first-section img {
+  vertical-align: top;
+}
+
+.first-text {
+  width: 370px;
+  height: 280px;
+  margin-left: 20px;
+}
+
+.first-text h1,
+.second-text h1,
+.third-text h1 {
+  font-weight: 800;
+  margin-bottom: 15px;
+  color: #23272a;
+  font-size: 2rem;
+}
+
+.first-text p,
+.second-text p,
+.third-text p,
+.fourth-text p {
+  font-size: 0.9rem;
+  color: #23272a;
+}
+
+#second-section {
+  padding: 50px;
+  background-color: #f6f6f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.second-text h1 {
+  width: 220px;
+}
+
+.second-text p {
+  width: 350px;
+}
+
+.third-text {
+  width: 250px;
+}
+
+#fourth-section {
+  flex-direction: column;
+  background-color: #f6f6f6;
+}
+
+.fourth-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fourth-text h1 {
+  font-family: "Luckiest Guy";
+  color: #23272a;
+  text-align: center;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.fourth-text p {
+  width: 720px;
+  text-align: center;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #23272a;
+  padding: 30px;
+}
+
+@media screen and (max-width: 431px) {
+  img {
+    max-width: 100%;
+  }
+  header {
+    display: flex;
+    justify-content: start;
+    align-items: flex-start;
+    padding: 30px;
+  }
+
+  header h1 {
+    text-align: start;
+    font-size: 2rem;
+  }
+  header p {
+    text-align: start;
+    width: 330px;
+  }
+
+  header div {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    gap: 10px;
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #second-section {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .first-text p {
+    width: 350px;
+  }
+  .second-text p {
+    width: 350px;
+  }
+
+  .fourth-text p {
+    width: 300px;
+  }
+}
