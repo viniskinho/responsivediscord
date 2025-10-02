@@ -56,6 +56,10 @@ header button {
   color: #23272a;
 }
 
+img {
+  max-width: 100%;
+}
+
 #link-nav {
   background-color: #23272a;
   color: white;
@@ -153,13 +157,9 @@ footer {
 }
 
 @media screen and (max-width: 431px) {
-  img {
-    max-width: 100%;
-  }
   header {
     display: flex;
-    justify-content: start;
-    align-items: flex-start;
+
     padding: 30px;
   }
 
